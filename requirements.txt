@@ -1,4 +1,4 @@
-youtube-transcript-api>=0.6.0
+gradio
+youtube-transcript-api==0.6.0
 transformers
 torch
-gradio
